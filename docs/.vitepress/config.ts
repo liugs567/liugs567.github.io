@@ -98,14 +98,42 @@ export default withMermaid(
         text: '后端',
         items: [
           { text: '系列', items: [] },
-          { text: '文章', items: [] },
+          {
+            text: '文章',
+            items: [
+              {
+                text: 'JWT 从入门到实战',
+                link: '/articles/backend/java/JWT%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E5%AE%9E%E6%88%98',
+              },
+              {
+                text: 'Spring AOP 通俗教程',
+                link: '/articles/backend/java/Spring%20AOP%20%E9%80%9A%E4%BF%97%E6%95%99%E7%A8%8B%EF%BC%9A%E4%BB%8E%E6%80%9D%E6%83%B3%E5%88%B0%E5%AE%9E%E9%99%85%E5%BA%94%E7%94%A8',
+              },
+              {
+                text: 'Spring Boot 核心知识点通俗教程',
+                link: '/articles/backend/java/Spring%20Boot%20%E6%A0%B8%E5%BF%83%E7%9F%A5%E8%AF%86%E7%82%B9%E9%80%9A%E4%BF%97%E6%95%99%E7%A8%8B%EF%BC%9A%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E7%90%86%E8%A7%A3',
+              },
+              {
+                text: 'Spring Boot 如何自定义注解',
+                link: '/articles/backend/java/Spring%20Boot%20%E5%A6%82%E4%BD%95%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B3%A8%E8%A7%A3',
+              },
+            ],
+          },
         ],
       },
       {
         text: 'AI',
         items: [
           { text: '系列', items: [] },
-          { text: '文章', items: [] },
+          {
+            text: '文章',
+            items: [
+              {
+                text: 'MCP 核心概念',
+                link: '/articles/ai/MCP%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5',
+              },
+            ],
+          },
         ],
       },
       {
