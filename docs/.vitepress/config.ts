@@ -102,6 +102,10 @@ export default withMermaid(
             text: '文章',
             items: [
               {
+                text: 'Spring Boot 学习路线',
+                link: '/articles/backend/java/Spring%20Boot%20%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%EF%BC%9A%E4%B8%8D%E5%AD%A6%20Spring%20Framework%20%E4%B9%9F%E8%83%BD%E7%9B%B4%E6%8E%A5%E4%B8%8A%E6%89%8B',
+              },
+              {
                 text: 'JWT 从入门到实战',
                 link: '/articles/backend/java/JWT%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E5%AE%9E%E6%88%98',
               },
