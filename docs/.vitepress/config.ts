@@ -97,7 +97,15 @@ export default withMermaid(
       {
         text: '后端',
         items: [
-          { text: '系列', items: [] },
+          {
+            text: '系列',
+            items: [
+              {
+                text: '图解 MySQL',
+                link: '/articles/backend/mysql/01.%E5%9F%BA%E7%A1%80%E7%AF%87/01.%E6%89%A7%E8%A1%8C%E4%B8%80%E6%9D%A1select%E8%AF%AD%E5%8F%A5%EF%BC%8C%E6%9C%9F%E9%97%B4%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88',
+              },
+            ],
+          },
           {
             text: '文章',
             items: [
